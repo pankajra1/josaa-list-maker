@@ -117,7 +117,7 @@ export default function App() {
     <div className="app">
       <header className="app-header">
         <div className="app-header-text">
-          <h1>JoSAA Priority List Maker</h1>
+          <h1>JoSAA Priority List Maker (for Rishi)</h1>
           <p>
             Search and filter choices on the left, build your ordered priority list on the right.
           </p>
