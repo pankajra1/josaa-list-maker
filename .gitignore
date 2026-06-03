@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Large JoSAA HTML dumps (keep locally; parsed JSON is committed)
+JoSAA.html
+all_JoSAA.html
+iiit_JoSAA.html
+gfti_JoSAA.html
+JoSAA_files/
+all_JoSAA_files/
